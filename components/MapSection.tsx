@@ -13,17 +13,17 @@ const MapSection: React.FC = () => {
             viewport={{ once: true }}
             className="lg:col-span-5"
           >
-            <h2 className="text-[10px] font-bold tracking-[0.4em] uppercase text-indigo-500 mb-8">Our Presence</h2>
-            <h3 className="text-4xl md:text-6xl font-bold tracking-tighter leading-tight mb-10">Strategic <br />Proximity.</h3>
+            <h2 className="text-[10px] font-bold tracking-[0.4em] uppercase text-indigo-500 mb-8">Lokasi Kami</h2>
+            <h3 className="text-4xl md:text-6xl font-bold tracking-tighter leading-tight mb-10 uppercase">Proksimitas <br />Strategis.</h3>
             <p className="text-white/40 text-lg leading-relaxed font-medium mb-12">
-              Located in the heart of the financial district, our boutique showroom is designed for discrete consultations and premium vehicle handovers.
+              Terletak di jantung distrik finansial, showroom butik kami dirancang untuk konsultasi diskrit dan serah terima kendaraan premium.
             </p>
             <div className="space-y-6">
               <div className="flex gap-6 items-center">
                 <div className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs">
                   <i className="fas fa-map-marker-alt"></i>
                 </div>
-                <p className="text-sm font-semibold tracking-wide">Pacific Century Place, SCBD, Jakarta</p>
+                <p className="text-sm font-semibold tracking-wide">Pacific Century Place, SCBD, Jakarta Selatan</p>
               </div>
               <div className="flex gap-6 items-center">
                 <div className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs">

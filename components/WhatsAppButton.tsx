@@ -18,7 +18,7 @@ const WhatsAppButton: React.FC = () => {
     >
       <i className="fab fa-whatsapp"></i>
       <div className="absolute right-full mr-4 px-4 py-2 bg-black text-white text-[10px] uppercase tracking-[0.2em] font-bold rounded-full whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none border border-white/10 shadow-2xl">
-        Concierge Chat
+        Obrolan Concierge
       </div>
     </motion.a>
   );

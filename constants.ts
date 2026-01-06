@@ -12,11 +12,11 @@ export const CARS: Car[] = [
     seats: 5,
     fuel: 'Hybrid',
     rating: 5.0,
-    description: 'The pinnacle of refined capability, the Range Rover Autobiography offers an unparalleled luxury SUV experience with a sophisticated hybrid powertrain.',
+    description: 'Puncak dari kemampuan yang halus, Range Rover Autobiography menawarkan pengalaman SUV mewah yang tak tertandingi dengan mesin hybrid yang canggih.',
     specs: {
       engine: '3.0L 6-Cylinder MHEV',
-      acceleration: '5.8s (0-100 km/h)',
-      topSpeed: '225 km/h',
+      acceleration: '5.8 detik (0-100 km/j)',
+      topSpeed: '225 km/j',
       horsepower: '395 hp'
     }
   },
@@ -28,13 +28,13 @@ export const CARS: Car[] = [
     pricePerDay: 7200000,
     transmission: 'Matic',
     seats: 4,
-    fuel: 'Electric',
+    fuel: 'Elektrik',
     rating: 5.0,
-    description: 'The soul, electrified. The Taycan Turbo S represents the future of performance, delivering soul-stirring acceleration and zero emissions.',
+    description: 'Jiwa yang dialiri listrik. Taycan Turbo S mewakili masa depan performa, memberikan akselerasi yang mendebarkan dengan emisi nol.',
     specs: {
       engine: 'Dual Electric Motors',
-      acceleration: '2.8s (0-100 km/h)',
-      topSpeed: '260 km/h',
+      acceleration: '2.8 detik (0-100 km/j)',
+      topSpeed: '260 km/j',
       horsepower: '750 hp'
     }
   },
@@ -46,13 +46,13 @@ export const CARS: Car[] = [
     pricePerDay: 5800000,
     transmission: 'Matic',
     seats: 4,
-    fuel: 'Petrol',
+    fuel: 'Bensin',
     rating: 4.9,
-    description: 'Uncompromising security meets ultimate luxury. The 7 Series Protection is engineered to keep you safe without sacrificing a single drop of comfort.',
+    description: 'Keamanan tanpa kompromi bertemu kemewahan tertinggi. 7 Series Protection dirancang untuk menjaga Anda tetap aman tanpa mengorbankan kenyamanan sedikitpun.',
     specs: {
       engine: '4.4L V8 Twin-Turbo',
-      acceleration: '6.6s (0-100 km/h)',
-      topSpeed: '210 km/h',
+      acceleration: '6.6 detik (0-100 km/j)',
+      topSpeed: '210 km/j',
       horsepower: '530 hp'
     }
   },
@@ -64,13 +64,13 @@ export const CARS: Car[] = [
     pricePerDay: 8900000,
     transmission: 'Matic',
     seats: 4,
-    fuel: 'Petrol',
+    fuel: 'Bensin',
     rating: 5.0,
-    description: 'The ultimate statement of executive luxury. The S680 features a legendary V12 engine and a cabin crafted from the finest materials known to man.',
+    description: 'Pernyataan kemewahan eksekutif yang mutlak. S680 menghadirkan mesin V12 legendaris dan kabin yang dibuat dari material terbaik yang pernah ada.',
     specs: {
       engine: '6.0L V12 Biturbo',
-      acceleration: '4.5s (0-100 km/h)',
-      topSpeed: '250 km/h',
+      acceleration: '4.5 detik (0-100 km/j)',
+      topSpeed: '250 km/j',
       horsepower: '621 hp'
     }
   },
@@ -82,13 +82,13 @@ export const CARS: Car[] = [
     pricePerDay: 3800000,
     transmission: 'Matic',
     seats: 6,
-    fuel: 'Electric',
+    fuel: 'Elektrik',
     rating: 4.9,
-    description: 'Beyond ludicrous. The Model X Plaid is the highest performing SUV ever built, featuring a tri-motor system and iconic falcon wing doors.',
+    description: 'Melampaui kecepatan. Model X Plaid adalah SUV dengan performa tertinggi yang pernah dibuat, menampilkan sistem tri-motor dan pintu falcon yang ikonik.',
     specs: {
       engine: 'Tri-Motor AWD',
-      acceleration: '2.6s (0-100 km/h)',
-      topSpeed: '262 km/h',
+      acceleration: '2.6 detik (0-100 km/j)',
+      topSpeed: '262 km/j',
       horsepower: '1,020 hp'
     }
   },
@@ -100,13 +100,13 @@ export const CARS: Car[] = [
     pricePerDay: 4200000,
     transmission: 'Matic',
     seats: 4,
-    fuel: 'Electric',
+    fuel: 'Elektrik',
     rating: 4.8,
-    description: 'Where art meets aerodynamics. The RS e-tron GT combines breathtaking design with innovative electric performance for a grand touring experience.',
+    description: 'Di mana seni bertemu aerodinamika. RS e-tron GT menggabungkan desain yang memukau dengan performa listrik yang inovatif untuk pengalaman touring terbaik.',
     specs: {
       engine: 'Dual Electric Motors',
-      acceleration: '3.3s (0-100 km/h)',
-      topSpeed: '250 km/h',
+      acceleration: '3.3 detik (0-100 km/j)',
+      topSpeed: '250 km/j',
       horsepower: '637 hp'
     }
   }
@@ -115,26 +115,26 @@ export const CARS: Car[] = [
 export const SERVICES: ServiceItem[] = [
   {
     id: 1,
-    title: 'Self-Guided Mastery',
-    description: 'Direct access to our most prestigious units with total autonomy.',
+    title: 'Kemudi Mandiri',
+    description: 'Akses langsung ke unit paling prestisius kami dengan otonomi penuh di tangan Anda.',
     icon: 'fa-location-arrow',
   },
   {
     id: 2,
-    title: 'Executive Chauffeur',
-    description: 'Discreet, professional navigation by elite-trained chauffeurs.',
+    title: 'Supir Eksekutif',
+    description: 'Navigasi profesional dan diskrit oleh supir-supir elit yang terlatih khusus.',
     icon: 'fa-chess-king',
   },
   {
     id: 3,
-    title: 'Bespoke Concierge',
-    description: '24/7 dedicated assistance for your dynamic lifestyle requirements.',
+    title: 'Layanan Concierge',
+    description: 'Bantuan dedikasi 24/7 untuk setiap kebutuhan gaya hidup dinamis Anda.',
     icon: 'fa-shield-heart',
   },
   {
     id: 4,
-    title: 'Global VIP Relay',
-    description: 'Seamless airport-to-destination transitions across major cities.',
+    title: 'Relay VIP Global',
+    description: 'Transisi mulus dari bandara ke destinasi di berbagai kota besar di Indonesia.',
     icon: 'fa-paper-plane',
   }
 ];
@@ -143,18 +143,18 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     id: 1,
     name: 'Alexander V.',
-    role: 'Managing Director',
-    content: 'The attention to detail in their fleet maintenance is unprecedented. It is not just a rental; it is a curated experience.',
+    role: 'Direktur Pelaksana',
+    content: 'Perhatian terhadap detail dalam perawatan armada mereka tidak tertandingi. Ini bukan sekadar sewa; ini adalah pengalaman yang dikurasi.',
     avatar: 'https://i.pravatar.cc/150?u=alex',
   },
   {
     id: 2,
     name: 'Eleanor Sterling',
-    role: 'Private Equity',
-    content: 'Incomparable service. The chauffeur was punctual, discreet, and the vehicle was in pristine condition.',
+    role: 'Ekuitas Swasta',
+    content: 'Layanan yang tiada banding. Supirnya tepat waktu, diskrit, dan kendaraan dalam kondisi sangat sempurna.',
     avatar: 'https://i.pravatar.cc/150?u=eleanor',
   }
 ];
 
 export const WHATSAPP_NUMBER = '6285398009506';
-export const WHATSAPP_MESSAGE = 'Greetings AutoDrive, I require assistance with a premium reservation:';
+export const WHATSAPP_MESSAGE = 'Salam AutoDrive, saya memerlukan bantuan untuk reservasi premium:';

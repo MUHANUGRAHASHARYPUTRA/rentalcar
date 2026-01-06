@@ -9,11 +9,11 @@ const Services: React.FC = () => {
       <div className="container mx-auto max-w-7xl">
         <div className="flex flex-col md:flex-row justify-between items-end mb-24 gap-8">
           <div className="max-w-2xl">
-            <h2 className="text-[10px] font-bold tracking-[0.4em] uppercase text-indigo-500 mb-6 px-4 py-1.5 bg-indigo-500/10 rounded-full w-fit">Services</h2>
-            <h3 className="text-4xl md:text-6xl font-bold tracking-tighter leading-tight">Elevating Every <br />Segment of the Journey.</h3>
+            <h2 className="text-[10px] font-bold tracking-[0.4em] uppercase text-indigo-500 mb-6 px-4 py-1.5 bg-indigo-500/10 rounded-full w-fit">Layanan Kami</h2>
+            <h3 className="text-4xl md:text-6xl font-bold tracking-tighter leading-tight">Meningkatkan Setiap <br />Detik Perjalanan Anda.</h3>
           </div>
           <p className="text-white/30 max-w-xs text-sm font-medium leading-relaxed mb-2">
-            Beyond transportation, we offer a dedicated ecosystem of luxury and reliability.
+            Lebih dari sekadar transportasi, kami menawarkan ekosistem kemewahan dan keandalan yang berdedikasi.
           </p>
         </div>
 

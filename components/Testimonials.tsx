@@ -8,8 +8,8 @@ const Testimonials: React.FC = () => {
     <section id="testimoni" className="py-40 bg-black overflow-hidden px-6">
       <div className="container mx-auto max-w-7xl">
         <div className="text-center mb-32">
-          <h2 className="text-[10px] font-bold tracking-[0.5em] uppercase text-white/30 mb-8">Reflections</h2>
-          <h3 className="text-4xl md:text-6xl font-bold tracking-tighter">Words from our <br />Elite Clientele.</h3>
+          <h2 className="text-[10px] font-bold tracking-[0.5em] uppercase text-white/30 mb-8">Refleksi Klien</h2>
+          <h3 className="text-4xl md:text-6xl font-bold tracking-tighter uppercase">Kata Mereka <br />Yang Telah Bergabung.</h3>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8">

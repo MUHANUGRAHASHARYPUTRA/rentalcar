@@ -12,6 +12,13 @@ const Navbar: React.FC = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  const menuItems = [
+    { name: 'Armada', href: '#daftar-mobil' },
+    { name: 'Layanan', href: '#layanan' },
+    { name: 'Atmosfer', href: '#atmosfer' },
+    { name: 'Testimoni', href: '#testimoni' }
+  ];
+
   return (
     <motion.nav 
       initial={{ y: -50, opacity: 0 }}
@@ -28,17 +35,17 @@ const Navbar: React.FC = () => {
           AutoDrive
         </a>
 
-        <div className="hidden md:flex items-center space-x-12">
-          {['Armada', 'Layanan', 'Testimoni'].map((item) => (
+        <div className="hidden md:flex items-center space-x-10">
+          {menuItems.map((item) => (
             <a 
-              key={item} 
-              href={`#${item.toLowerCase() === 'armada' ? 'daftar-mobil' : item.toLowerCase()}`}
-              className="text-[11px] uppercase tracking-[0.2em] font-semibold text-white/50 hover:text-white transition-colors"
+              key={item.name} 
+              href={item.href}
+              className="text-[10px] uppercase tracking-[0.2em] font-semibold text-white/50 hover:text-white transition-colors"
             >
-              {item}
+              {item.name}
             </a>
           ))}
-          <a href="#kontak" className="px-6 py-2 bg-white text-black text-[11px] uppercase tracking-[0.1em] font-bold rounded-full hover:scale-105 transition-transform active:scale-95">
+          <a href="#kontak" className="px-6 py-2 bg-white text-black text-[10px] uppercase tracking-[0.1em] font-bold rounded-full hover:scale-105 transition-transform active:scale-95">
             Reservasi
           </a>
         </div>
@@ -63,16 +70,23 @@ const Navbar: React.FC = () => {
             <button onClick={() => setIsOpen(false)} className="absolute top-10 right-10 text-white text-2xl">
               <i className="fas fa-times"></i>
             </button>
-            {['Armada', 'Layanan', 'Testimoni', 'Kontak'].map((item) => (
+            {menuItems.map((item) => (
               <a 
-                key={item} 
-                href={`#${item.toLowerCase() === 'armada' ? 'daftar-mobil' : item.toLowerCase()}`}
+                key={item.name} 
+                href={item.href}
                 className="text-4xl font-light tracking-tight hover:text-white/50 transition-colors"
                 onClick={() => setIsOpen(false)}
               >
-                {item}
+                {item.name}
               </a>
             ))}
+            <a 
+              href="#kontak" 
+              className="text-4xl font-light tracking-tight hover:text-white/50 transition-colors"
+              onClick={() => setIsOpen(false)}
+            >
+              Kontak
+            </a>
           </motion.div>
         )}
       </AnimatePresence>

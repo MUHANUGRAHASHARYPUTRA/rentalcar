@@ -14,6 +14,13 @@ const CarDetailsModal: React.FC<CarDetailsModalProps> = ({ car, onClose }) => {
 
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`${WHATSAPP_MESSAGE} ${car.name}`)}`;
 
+  const specLabels: Record<string, string> = {
+    engine: 'Mesin',
+    acceleration: 'Akselerasi',
+    horsepower: 'Tenaga',
+    topSpeed: 'Kecepatan Puncak'
+  };
+
   return (
     <AnimatePresence>
       <motion.div
@@ -38,7 +45,7 @@ const CarDetailsModal: React.FC<CarDetailsModalProps> = ({ car, onClose }) => {
           </button>
 
           <div className="grid grid-cols-1 lg:grid-cols-2">
-            <div className="h-64 lg:h-full relative bg-neutral-900">
+            <div className="h-80 lg:h-auto relative bg-neutral-900">
               <img 
                 src={car.image} 
                 alt={car.name} 
@@ -49,7 +56,7 @@ const CarDetailsModal: React.FC<CarDetailsModalProps> = ({ car, onClose }) => {
 
             <div className="p-8 md:p-16">
               <span className="text-[10px] font-bold text-indigo-400 uppercase tracking-[0.4em] mb-4 block">
-                {car.category} Edition
+                Edisi {car.category}
               </span>
               <h2 className="text-4xl md:text-6xl font-bold tracking-tighter mb-8">{car.name}</h2>
               
@@ -59,10 +66,10 @@ const CarDetailsModal: React.FC<CarDetailsModalProps> = ({ car, onClose }) => {
 
               <div className="grid grid-cols-2 gap-8 mb-16">
                 {[
-                  { label: 'Engine', val: car.specs.engine },
-                  { label: '0-100 KM/H', val: car.specs.acceleration },
-                  { label: 'Max Output', val: car.specs.horsepower },
-                  { label: 'Top Speed', val: car.specs.topSpeed },
+                  { label: specLabels.engine, val: car.specs.engine },
+                  { label: specLabels.acceleration, val: car.specs.acceleration },
+                  { label: specLabels.horsepower, val: car.specs.horsepower },
+                  { label: specLabels.topSpeed, val: car.specs.topSpeed },
                 ].map((spec, i) => (
                   <div key={i}>
                     <p className="text-[10px] uppercase tracking-[0.2em] text-white/30 mb-2">{spec.label}</p>
@@ -75,12 +82,12 @@ const CarDetailsModal: React.FC<CarDetailsModalProps> = ({ car, onClose }) => {
                 <a 
                   href={waUrl}
                   target="_blank"
-                  className="w-full sm:w-auto px-12 py-5 bg-white text-black font-bold rounded-full hover:scale-105 transition-transform text-center"
+                  className="w-full sm:w-auto px-12 py-5 bg-white text-black text-xs font-bold uppercase tracking-widest rounded-full hover:scale-105 transition-transform text-center"
                 >
-                  Reserve Now
+                  Pesan Sekarang
                 </a>
                 <div className="text-2xl font-bold tracking-tighter">
-                  IDR {(car.pricePerDay / 1000000).toFixed(1)}M <span className="text-sm text-white/30 uppercase tracking-widest ml-2">/ Day</span>
+                  Rp {(car.pricePerDay / 1000000).toFixed(1)}JT <span className="text-sm text-white/30 uppercase tracking-widest ml-2">/ Hari</span>
                 </div>
               </div>
             </div>
